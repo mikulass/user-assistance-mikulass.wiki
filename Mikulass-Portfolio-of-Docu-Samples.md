@@ -1,6 +1,6 @@
 # Table of Content
-1. [Title of My document](Title-of-My-Document)
-1. [Subtitle of My Document](Subtitle-of-My-Document)
+1. [Title of My document](#Title-of-My-Document)
+1. [Subtitle of My Document](#Subtitle-of-My-Document)
 
 # Title of My Document
 
