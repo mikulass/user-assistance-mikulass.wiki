@@ -7,4 +7,4 @@ Table 1
 --- | --- | --- 
 |Text1 | Text2 | Text3
 
-![Image Grass](https://github.com/mikulass/user-assistance-mikulass/blob/main/imagem.JPG)
+![Grass](https://github.com/mikulass/user-assistance-mikulass/blob/main/imagem.JPG)
