@@ -3,8 +3,12 @@
 1. [Subtitle of My Document](Subtitle-of-My-Document)
 
 # Title of My Document
+
+Here is my title
+
 ## Subtitle of My Document
-Here is my documentation
+
+Here is my documentation and subtitle
 
 Table 1
 |Col1 | Col2 | Col3 |
